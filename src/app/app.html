@@ -1,0 +1,11 @@
+<main class="main">
+  <h1>Timer</h1>
+  <div>
+    {{ seconds.valueChanges | async }}
+  </div>
+  <input type="number" name="seconds" id="seconds" [formControl]="seconds" />
+  <button (click)="startTimer()">Start</button>
+  <button (click)="stopTimer()">Stop</button>
+</main>
+
+<router-outlet />
